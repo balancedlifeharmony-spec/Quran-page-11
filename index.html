@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سورة البقرة - آيات ٦٧-٧٦ | Surah Al-Baqarah - Verses 67-76</title>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Lato:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            line-height: 1.8;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+            padding-top: 0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        .navigation {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .nav-link {
+            background: linear-gradient(45deg, #8b4513, #a0522d);
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .nav-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .audio-player-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .audio-player-section h3 {
+            color: #8b4513;
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+
+        .audio-player-section p {
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 0.95rem;
+        }
+
+        .audio-controls {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+        }
+
+        audio {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 25px;
+            outline: none;
+        }
+
+        audio::-webkit-media-controls-panel {
+            background: linear-gradient(45deg, #8b4513, #a0522d);
+        }
+
+        .reciter-info {
+            font-family: 'Amiri', serif;
+            color: #8b4513;
+            font-size: 1.1rem;
+            margin-top: 10px;
+        }
+
+        .verse-selector {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            justify-content: center;
+            margin-top: 15px;
+        }
+
+        .verse-btn {
+            background: linear-gradient(45deg, #8b4513, #a0522d);
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .verse-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(139, 69, 19, 0.3);
+        }
+
+        .verse-btn.active {
+            background: linear-gradient(45deg, #a0522d, #8b4513);
+            box-shadow: 0 0 15px rgba(139, 69, 19, 0.5);
+        }
+
+        .header h1 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .arabic-title {
+            font-family: 'Amiri', serif;
+            font-size: 2rem;
+            color: #8b4513;
+            margin-bottom: 10px;
+            direction: rtl;
+        }
+
+        .page-info {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 10px;
+        }
+
+        .verses-container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .verse {
+            margin-bottom: 40px;
+            padding: 25px;
+            background: linear-gradient(to right, #f8f9fa, #ffffff);
+            border-left: 5px solid #8b4513;
+            border-radius: 10px;
+            transition: transform 0.3s ease;
+        }
+
+        .verse:hover {
+            transform: translateX(5px);
+        }
+
+        .verse-number {
+            display: inline-block;
+            background: linear-gradient(45deg, #8b4513, #a0522d);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            font-size: 0.9rem;
+        }
+
+        .arabic-text {
+            font-family: 'Amiri Quran', 'Amiri', serif;
+            font-size: 2rem;
+            line-height: 2.8;
+            text-align: right;
+            direction: rtl;
+            color: #1a472a;
+            margin: 20px 0;
+            padding: 25px;
+            background: #f8fdf9;
+            border-radius: 8px;
+            border: 2px solid #8b4513;
+        }
+
+        .english-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+            margin-top: 15px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .reflection-section {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+        }
+
+        .reflection-section h2 {
+            color: #8b4513;
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            text-align: center;
+        }
+
+        .reflection-point {
+            margin-bottom: 30px;
+            padding: 25px;
+            background: linear-gradient(to right, #fff, #f8f9fa);
+            border-left: 4px solid #a0522d;
+            border-radius: 8px;
+        }
+
+        .reflection-point h3 {
+            color: #8b4513;
+            margin-bottom: 15px;
+        }
+
+        .reflection-arabic {
+            font-family: 'Amiri', serif;
+            font-size: 1.3rem;
+            line-height: 2.2;
+            text-align: right;
+            direction: rtl;
+            color: #2c3e50;
+            padding: 15px;
+            background: #f8fdf9;
+            border-radius: 6px;
+            margin-bottom: 15px;
+        }
+
+        .reflection-english {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #555;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 6px;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .footer-text {
+            color: #666;
+            font-style: italic;
+            margin: 10px 0;
+        }
+
+        @media print {
+            body {
+                background: white;
+            }
+            .navigation {
+                display: none;
+            }
+        }
+    </style>
+    <script>
+        let currentVerse = 67;
+        
+        function playVerse(verseNumber) {
+            currentVerse = verseNumber;
+            const audio = document.getElementById('quranAudio');
+            const source = document.getElementById('audioSource');
+            
+            // Format verse number to 3 digits (e.g., 067)
+            const formattedVerse = String(verseNumber).padStart(3, '0');
+            
+            // Update audio source
+            source.src = `https://everyayah.com/data/Abdul_Basit_Murattal_192kbps/002${formattedVerse}.mp3`;
+            
+            // Load and play
+            audio.load();
+            audio.play();
+            
+            // Update button styles
+            document.querySelectorAll('.verse-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+        }
+        
+        // Auto-play next verse when current one ends
+        document.addEventListener('DOMContentLoaded', function() {
+            const audio = document.getElementById('quranAudio');
+            
+            audio.addEventListener('ended', function() {
+                if (currentVerse < 76) {
+                    const nextBtn = document.querySelector(`[onclick="playVerse(${currentVerse + 1})"]`);
+                    if (nextBtn) {
+                        nextBtn.click();
+                    }
+                }
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="navigation">
+            <a href="#" class="nav-link">← Previous Page</a>
+            <a href="#" class="nav-link">Next Page →</a>
+        </div>
+
+        <div class="header">
+            <div class="arabic-title">سورة البقرة</div>
+            <h1>Surah Al-Baqarah (The Cow)</h1>
+            <div class="page-info">Page 11 | Verses 67-76</div>
+        </div>
+
+        <div class="audio-player-section">
+            <h3>🎧 استماع للآيات | Listen to the Verses</h3>
+            <p>القارئ: عبد الباسط عبد الصمد | Reciter: Abdul Basit Abdus Samad</p>
+            
+            <div class="audio-controls">
+                <audio id="quranAudio" controls>
+                    <source id="audioSource" src="https://everyayah.com/data/Abdul_Basit_Murattal_192kbps/002067.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+                
+                <div class="verse-selector">
+                    <button class="verse-btn active" onclick="playVerse(67)">Verse 67</button>
+                    <button class="verse-btn" onclick="playVerse(68)">Verse 68</button>
+                    <button class="verse-btn" onclick="playVerse(69)">Verse 69</button>
+                    <button class="verse-btn" onclick="playVerse(70)">Verse 70</button>
+                    <button class="verse-btn" onclick="playVerse(71)">Verse 71</button>
+                    <button class="verse-btn" onclick="playVerse(72)">Verse 72</button>
+                    <button class="verse-btn" onclick="playVerse(73)">Verse 73</button>
+                    <button class="verse-btn" onclick="playVerse(74)">Verse 74</button>
+                    <button class="verse-btn" onclick="playVerse(75)">Verse 75</button>
+                    <button class="verse-btn" onclick="playVerse(76)">Verse 76</button>
+                </div>
+                
+                <div class="reciter-info">
+                    بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ
+                </div>
+            </div>
+        </div>
+
+        <div class="verses-container">
+            <div class="verse">
+                <span class="verse-number">Verse 67</span>
+                <div class="arabic-text">
+                    وَإِذْ قَالَ مُوسَىٰ لِقَوْمِهِۦٓ إِنَّ ٱللَّهَ يَأْمُرُكُمْ أَن تَذْبَحُوا۟ بَقَرَةًۭ ۖ قَالُوٓا۟ أَتَتَّخِذُنَا هُزُوًۭا ۖ قَالَ أَعُوذُ بِٱللَّهِ أَنْ أَكُونَ مِنَ ٱلْجَٰهِلِينَ
+                </div>
+                <div class="english-text">
+                    And [recall] when Moses said to his people, "Indeed, Allah commands you to slaughter a cow." They said, "Do you take us in ridicule?" He said, "I seek refuge in Allah from being among the ignorant."
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 68</span>
+                <div class="arabic-text">
+                    قَالُوا۟ ٱدْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا هِىَ ۚ قَالَ إِنَّهُۥ يَقُولُ إِنَّهَا بَقَرَةٌۭ لَّا فَارِضٌۭ وَلَا بِكْرٌ عَوَانٌۢ بَيْنَ ذَٰلِكَ ۖ فَٱفْعَلُوا۟ مَا تُؤْمَرُونَ
+                </div>
+                <div class="english-text">
+                    They said, "Call upon your Lord to make clear to us what it is." [Moses] said, "[Allah] says, 'It is a cow which is neither old nor virgin, but median between that,' so do what you are commanded."
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 69</span>
+                <div class="arabic-text">
+                    قَالُوا۟ ٱدْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا لَوْنُهَا ۚ قَالَ إِنَّهُۥ يَقُولُ إِنَّهَا بَقَرَةٌۭ صَفْرَآءُ فَاقِعٌۭ لَّوْنُهَا تَسُرُّ ٱلنَّٰظِرِينَ
+                </div>
+                <div class="english-text">
+                    They said, "Call upon your Lord to show us what is her color." He said, "He says, 'It is a yellow cow, bright in color - pleasing to the observers.'"
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 70</span>
+                <div class="arabic-text">
+                    قَالُوا۟ ٱدْعُ لَنَا رَبَّكَ يُبَيِّن لَّنَا مَا هِىَ إِنَّ ٱلْبَقَرَ تَشَٰبَهَ عَلَيْنَا وَإِنَّآ إِن شَآءَ ٱللَّهُ لَمُهْتَدُونَ
+                </div>
+                <div class="english-text">
+                    They said, "Call upon your Lord to make clear to us what it is. Indeed, [all] cows look alike to us. And indeed we, if Allah wills, will be guided."
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 71</span>
+                <div class="arabic-text">
+                    قَالَ إِنَّهُۥ يَقُولُ إِنَّهَا بَقَرَةٌۭ لَّا ذَلُولٌۭ تُثِيرُ ٱلْأَرْضَ وَلَا تَسْقِى ٱلْحَرْثَ مُسَلَّمَةٌۭ لَّا شِيَةَ فِيهَا ۚ قَالُوا۟ ٱلْـَٰٔنَ جِئْتَ بِٱلْحَقِّ ۚ فَذَبَحُوهَا وَمَا كَادُوا۟ يَفْعَلُونَ
+                </div>
+                <div class="english-text">
+                    He said, "He says, 'It is a cow neither trained to plow the earth nor to irrigate the field, one free from fault with no spot upon her.'" They said, "Now you have come with the truth." So they slaughtered her, but they could hardly do it.
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 72</span>
+                <div class="arabic-text">
+                    وَإِذْ قَتَلْتُمْ نَفْسًۭا فَٱدَّٰرَٰٔتُمْ فِيهَا ۖ وَٱللَّهُ مُخْرِجٌۭ مَّا كُنتُمْ تَكْتُمُونَ
+                </div>
+                <div class="english-text">
+                    And [recall] when you slew a man and disputed over it, but Allah was to bring out that which you were concealing.
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 73</span>
+                <div class="arabic-text">
+                    فَقُلْنَا ٱضْرِبُوهُ بِبَعْضِهَا ۚ كَذَٰلِكَ يُحْىِ ٱللَّهُ ٱلْمَوْتَىٰ وَيُرِيكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَعْقِلُونَ
+                </div>
+                <div class="english-text">
+                    So We said, "Strike the slain man with part of it." Thus does Allah bring the dead to life, and He shows you His signs that you might reason.
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 74</span>
+                <div class="arabic-text">
+                    ثُمَّ قَسَتْ قُلُوبُكُم مِّنۢ بَعْدِ ذَٰلِكَ فَهِىَ كَٱلْحِجَارَةِ أَوْ أَشَدُّ قَسْوَةًۭ ۚ وَإِنَّ مِنَ ٱلْحِجَارَةِ لَمَا يَتَفَجَّرُ مِنْهُ ٱلْأَنْهَٰرُ ۚ وَإِنَّ مِنْهَا لَمَا يَشَّقَّقُ فَيَخْرُجُ مِنْهُ ٱلْمَآءُ ۚ وَإِنَّ مِنْهَا لَمَا يَهْبِطُ مِنْ خَشْيَةِ ٱللَّهِ ۗ وَمَا ٱللَّهُ بِغَٰفِلٍ عَمَّا تَعْمَلُونَ
+                </div>
+                <div class="english-text">
+                    Then your hearts became hardened after that, being like stones or even harder. For indeed, there are stones from which rivers burst forth, and there are some of them that split open and water comes out, and there are some of them that fall down for fear of Allah. And Allah is not unaware of what you do.
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 75</span>
+                <div class="arabic-text">
+                    ۞ أَفَتَطْمَعُونَ أَن يُؤْمِنُوا۟ لَكُمْ وَقَدْ كَانَ فَرِيقٌۭ مِّنْهُمْ يَسْمَعُونَ كَلَٰمَ ٱللَّهِ ثُمَّ يُحَرِّفُونَهُۥ مِنۢ بَعْدِ مَا عَقَلُوهُ وَهُمْ يَعْلَمُونَ
+                </div>
+                <div class="english-text">
+                    Do you covet [the hope, O believers], that they would believe for you while a party of them used to hear the words of Allah and then distort the Torah after they had understood it while they were knowing?
+                </div>
+            </div>
+
+            <div class="verse">
+                <span class="verse-number">Verse 76</span>
+                <div class="arabic-text">
+                    وَإِذَا لَقُوا۟ ٱلَّذِينَ ءَامَنُوا۟ قَالُوٓا۟ ءَامَنَّا وَإِذَا خَلَا بَعْضُهُمْ إِلَىٰ بَعْضٍۢ قَالُوٓا۟ أَتُحَدِّثُونَهُم بِمَا فَتَحَ ٱللَّهُ عَلَيْكُمْ لِيُحَآجُّوكُم بِهِۦ عِندَ رَبِّكُمْ ۚ أَفَلَا تَعْقِلُونَ
+                </div>
+                <div class="english-text">
+                    And when they meet those who believe, they say, "We have believed"; but when they are alone with one another, they say, "Do you talk to them about what Allah has revealed to you so they can argue with you about it before your Lord?" Then will you not reason?
+                </div>
+            </div>
+        </div>
+
+        <div class="reflection-section">
+            <h2>💭 تأملات يومية | Daily Reflections</h2>
+            
+            <div class="reflection-point">
+                <h3>🐄 قصة البقرة | The Story of the Cow</h3>
+                <div class="reflection-arabic">
+                    أمر الله بني إسرائيل بذبح بقرة، لكنهم بدلاً من الامتثال الفوري، أكثروا من الأسئلة حتى صعّبوا الأمر على أنفسهم. الطاعة المباشرة لأوامر الله هي الأسهل، والتسويف والتعقيد يجلبان المشقة. علينا أن نمتثل بسرعة عندما نعرف أمر الله.
+                </div>
+                <div class="reflection-english">
+                    Allah commanded the Israelites to slaughter a cow, but instead of immediate compliance, they asked excessive questions until they made it difficult for themselves. Direct obedience to Allah's commands is easiest, while procrastination and overcomplication bring hardship. We should comply quickly when we know Allah's command.
+                </div>
+            </div>
+
+            <div class="reflection-point">
+                <h3>🔍 كشف الحقيقة | Unveiling the Truth</h3>
+                <div class="reflection-arabic">
+                    عندما ضُرب القتيل ببعض البقرة، عاد للحياة وكشف القاتل. الله قادر على إظهار كل حقيقة مخفية. لا يمكن إخفاء شيء عن الله، ويوم القيامة ستُكشف كل الأسرار. هذه معجزة تذكّرنا بقدرة الله على إحياء الموتى.
+                </div>
+                <div class="reflection-english">
+                    When the slain man was struck with part of the cow, he came back to life and revealed his killer. Allah is capable of exposing every hidden truth. Nothing can be concealed from Allah, and on the Day of Judgment, all secrets will be revealed. This miracle reminds us of Allah's power to bring the dead to life.
+                </div>
+            </div>
+
+            <div class="reflection-point">
+                <h3>💔 قسوة القلوب | Hardness of Hearts</h3>
+                <div class="reflection-arabic">
+                    رغم رؤية المعجزات، قست قلوبهم كالحجارة أو أشد. القلب القاسي لا ينتفع بالآيات مهما كانت واضحة. حتى الحجارة أرقّ من بعض القلوب - فمنها ما يتفجر منه الماء، ومنها ما يخشى الله. نسأل الله قلوبًا رقيقة خاشعة.
+                </div>
+                <div class="reflection-english">
+                    Despite witnessing miracles, their hearts became hardened like stones or harder. A hardened heart cannot benefit from signs no matter how clear. Even stones are softer than some hearts - some burst forth with water, and some fear Allah. We ask Allah for soft, humble hearts.
+                </div>
+            </div>
+
+            <div class="reflection-point">
+                <h3>📖 تحريف الكلام | Distortion of Scripture</h3>
+                <div class="reflection-arabic">
+                    كان فريق منهم يسمعون كلام الله ثم يحرّفونه عن عمد وهم يعلمون. تحريف كلام الله من أعظم الذنوب. يجب علينا حفظ كتاب الله وفهمه بصدق دون تحريف أو تأويل يخدم الأهواء. القرآن محفوظ بحفظ الله.
+                </div>
+                <div class="reflection-english">
+                    A group among them would hear the word of Allah and then deliberately distort it while knowing. Distorting Allah's word is among the greatest sins. We must preserve Allah's book and understand it sincerely without distortion or interpretation that serves desires. The Quran is preserved by Allah's protection.
+                </div>
+            </div>
+
+            <div class="reflection-point">
+                <h3>🎭 النفاق والإخفاء | Hypocrisy and Concealment</h3>
+                <div class="reflection-arabic">
+                    عندما يلقون المؤمنين يقولون آمنا، وإذا خلا بعضهم لبعض يلومون بعضهم على كشف ما أنزل الله. النفاق والوجهان من أخطر الأمراض القلبية. الإخلاص والصدق مع الله ومع الناس هو طريق المؤمن الحق.
+                </div>
+                <div class="reflection-english">
+                    When they meet believers they say "we believe," but when alone together they blame each other for revealing what Allah has disclosed. Hypocrisy and two-facedness are among the most dangerous heart diseases. Sincerity and truthfulness with Allah and people is the path of the true believer.
+                </div>
+            </div>
+
+            <div class="reflection-point">
+                <h3>🧠 استخدام العقل | Using Reason</h3>
+                <div class="reflection-arabic">
+                    تكررت كلمة "تعقلون" في هذه الآيات. الله يدعونا لاستخدام عقولنا للتفكّر في آياته وقدرته. الإيمان ليس أعمى، بل مبني على التفكّر والتدبّر. المعجزات والآيات تدعونا للتفكير العميق في عظمة الخالق.
+                </div>
+                <div class="reflection-english">
+                    The word "reason" (ta'qiloon) is repeated in these verses. Allah calls us to use our minds to reflect on His signs and power. Faith is not blind, but built on contemplation and reflection. Miracles and signs invite us to think deeply about the greatness of the Creator.
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-text">
+                "كَذَٰلِكَ يُحْىِ ٱللَّهُ ٱلْمَوْتَىٰ وَيُرِيكُمْ ءَايَٰتِهِۦ لَعَلَّكُمْ تَعْقِلُونَ"
+            </div>
+            <div class="footer-text">
+                "Thus does Allah bring the dead to life, and He shows you His signs that you might reason"
+            </div>
+            <div class="footer-text">
+                May this daily reflection bring us closer to Allah and increase our understanding of His words
+            </div>
+            <div class="footer-text">
+                🤲 آمين يا رب العالمين | Ameen Ya Rabb Al-Alameen 🤲
+            </div>
+        </div>
+    </div>
+</body>
+</html>
